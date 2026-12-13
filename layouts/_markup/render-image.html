@@ -1,0 +1,16 @@
+{{- $u := urls.Parse .Destination }}
+{{- $src := $u.String }}
+{{- $w := 0 }}{{ $h := 0 }}
+{{- if not $u.IsAbs }}
+  {{- with or (.PageInner.Resources.Get $u.Path) (resources.Get $u.Path) }}
+    {{- $src = .RelPermalink }}
+    {{- if in (slice "png" "jpeg" "gif" "webp") .MediaType.SubType }}{{ $w = .Width }}{{ $h = .Height }}{{ end }}
+  {{- end }}
+{{- end }}
+{{- $img := printf `<img src="%s" alt="%s"%s loading="lazy" decoding="async">` $src .PlainText (cond (gt $w 0) (printf ` width="%d" height="%d"` $w $h) "") }}
+{{- if .IsBlock }}
+<figure>
+  {{ $img | safeHTML }}
+  {{- with .Title }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+</figure>
+{{- else }}{{ $img | safeHTML }}{{ end -}}

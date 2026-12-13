@@ -1,0 +1,10 @@
+{{ define "main" }}
+{{ partial "masthead.html" . }}
+<main id="main" class="post">
+  <article>
+    <header class="post-head"><div class="post-margin"><p class="post-n"><span class="post-n-label">No.</span> 404</p></div>
+    <h1 class="post-title">This page isn't in the notebook</h1></header>
+    <div class="prose"><p>The link may be old or mistyped. The <a href="{{ "/" | relURL }}">list of entries</a> has everything that's been written.</p></div>
+  </article>
+</main>
+{{ end }}

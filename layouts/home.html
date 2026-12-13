@@ -1,0 +1,16 @@
+{{ define "main" }}
+{{- $posts := (where site.RegularPages "Section" "posts").ByDate.Reverse }}
+<header class="home-head">
+  <p class="home-margin">Notebook {{ site.Params.notebook }}<br><span class="visually-hidden">, </span>{{ len $posts }} {{ if eq (len $posts) 1 }}entry{{ else }}entries{{ end }}</p>
+  <h1 class="home-name">{{ site.Title }}</h1>
+  <p class="home-lede">{{ site.Params.description }}</p>
+  {{ partial "nav.html" . }}
+  {{ partial "subjects.html" false }}
+</header>
+<main id="main" class="home-main">
+  <h2 class="visually-hidden">All entries, newest first</h2>
+  {{ if $posts }}{{ partial "entry-list.html" $posts }}{{ else }}
+  <p class="empty">No entries yet. Add a Markdown file to <code>content/posts/</code> and it appears here.</p>
+  {{ end }}
+</main>
+{{ end }}

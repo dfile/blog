@@ -1,0 +1,55 @@
+baseURL = "https://example.org/"
+locale = "en-US"
+title = "Dan File"
+enableRobotsTXT = true
+
+[params]
+  description = "Data science, number theory, software and reliability engineering, worked out in public. Sometimes running and music."
+  author = "Dan File"
+  notebook = 1
+
+[taxonomies]
+  subject = "subjects"
+
+[permalinks]
+  [permalinks.page]
+    posts = "/:year/:contentbasename/"
+
+[outputs]
+  home = ["html", "rss"]
+  section = ["html"]
+  taxonomy = ["html"]
+  term = ["html"]
+
+[markup]
+  [markup.highlight]
+    noClasses = false
+    lineNos = false
+  [markup.goldmark]
+    [markup.goldmark.parser]
+      wrapStandAloneImageWithinParagraph = false
+      [markup.goldmark.parser.attribute]
+        block = true
+    [markup.goldmark.extensions]
+      [markup.goldmark.extensions.passthrough]
+        enable = true
+        [markup.goldmark.extensions.passthrough.delimiters]
+          block = [['\[', '\]'], ['$$', '$$']]
+          inline = [['\(', '\)'], ['$', '$']]
+
+[menus]
+  [[menus.main]]
+    name = "Entries"
+    pageRef = "/"
+    weight = 1
+  [[menus.main]]
+    name = "About"
+    pageRef = "/about"
+    weight = 2
+  [[menus.main]]
+    name = "Now"
+    pageRef = "/now"
+    weight = 3
+
+[services.rss]
+  limit = 50

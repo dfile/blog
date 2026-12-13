@@ -1,0 +1,6 @@
+{{- /* Entry number: position of the post among all posts, oldest = 1. */ -}}
+{{- $n := 0 -}}
+{{- range $i, $p := (where site.RegularPages "Section" "posts").ByDate -}}
+  {{- if eq $p $ }}{{ $n = add $i 1 }}{{ end -}}
+{{- end -}}
+{{- return $n -}}

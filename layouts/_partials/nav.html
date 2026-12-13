@@ -1,0 +1,10 @@
+<nav class="nav" aria-label="Site">
+  <ul>
+    {{- $page := . }}
+    {{- range site.Menus.main }}
+    {{- $active := or ($page.IsMenuCurrent "main" .) (and (eq .Name "Entries") (or $page.IsHome (eq $page.Section "posts") (eq $page.Kind "term") (eq $page.Kind "taxonomy"))) }}
+    <li><a href="{{ .URL }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+    {{- end }}
+    <li><a href="{{ "index.xml" | relURL }}">RSS</a></li>
+  </ul>
+</nav>

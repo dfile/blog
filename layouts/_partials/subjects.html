@@ -1,0 +1,12 @@
+{{- $current := . -}}
+{{- with site.Taxonomies.subjects }}
+<nav class="subjects" aria-label="Subjects">
+  <span class="subjects-label">Subjects</span>
+  <ul>
+    {{- range .ByCount }}
+    {{- $active := and $current (eq $current.RelPermalink .Page.RelPermalink) }}
+    <li><a href="{{ .Page.RelPermalink }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Page.LinkTitle }} <span class="count">{{ .Count }}</span></a></li>
+    {{- end }}
+  </ul>
+</nav>
+{{- end }}

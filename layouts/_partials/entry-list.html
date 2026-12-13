@@ -1,0 +1,14 @@
+{{- /* Context: slice of pages */ -}}
+<ol class="entries" reversed>
+  {{- range . }}
+  {{- $n := partial "entry-number.html" . }}
+  <li>
+    <a class="entry" href="{{ .RelPermalink }}">
+      <span class="entry-n" aria-hidden="true">{{ $n }}</span>
+      <span class="entry-title"><span class="visually-hidden">No. {{ $n }}: </span>{{ .Title }}{{ with .Params.revisions }}<span class="entry-rev">rev. {{ add (len .) 1 }}</span>{{ end }}</span>
+      <span class="entry-subject">{{ with .GetTerms "subjects" }}{{ (index . 0).LinkTitle }}{{ end }}</span>
+      <time class="entry-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02 Jan 2006" }}</time>
+    </a>
+  </li>
+  {{- end }}
+</ol>

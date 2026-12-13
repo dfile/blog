@@ -1,0 +1,5 @@
+{{- /* Compact masthead used on every page but home. */ -}}
+<header class="masthead">
+  <a class="masthead-name" href="{{ "/" | relURL }}">{{ site.Title }}</a>
+  {{ partial "nav.html" . }}
+</header>

@@ -1,0 +1,46 @@
+{{ define "main" }}
+{{ partial "masthead.html" . }}
+{{- $isPost := eq .Section "posts" }}
+<main id="main" class="post">
+  <article>
+    <header class="post-head">
+      <div class="post-margin">
+        {{- if $isPost }}
+        {{- $n := partial "entry-number.html" . }}
+        <p class="post-n"><span class="post-n-label">No.</span> {{ $n }}</p>
+        <dl class="post-meta">
+          <dt>Written</dt><dd><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02 Jan 2006" }}</time></dd>
+          {{- with .GetTerms "subjects" }}<dt>Subject</dt><dd>{{ range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}</dd>{{ end }}
+          <dt>Reading</dt><dd>{{ .ReadingTime }} min</dd>
+        </dl>
+        {{- end }}
+      </div>
+      <h1 class="post-title">{{ .Title }}</h1>
+      {{ with .Params.sample }}<p class="sample-note">Sample entry, written to show how posts render. Replace or delete it.</p>{{ end }}
+    </header>
+    {{- with .Params.revisions }}
+    <aside class="revisions" aria-label="Revision history">
+      <h2>Revisions</h2>
+      <ol>
+        {{- range . }}
+        <li><time datetime="{{ (time .date).Format "2006-01-02" }}">{{ (time .date).Format "02 Jan 2006" }}</time> {{ .note }}</li>
+        {{- end }}
+      </ol>
+    </aside>
+    {{- end }}
+    <div class="prose">
+      {{ .Content }}
+    </div>
+  </article>
+  {{- if $isPost }}
+  <nav class="pager" aria-label="More entries">
+    {{- with .PrevInSection }}{{ $n := partial "entry-number.html" . }}
+    <a class="pager-prev" href="{{ .RelPermalink }}"><span class="pager-label">Previous · No. {{ $n }}</span><span class="pager-title">{{ .Title }}</span></a>
+    {{- end }}
+    {{- with .NextInSection }}{{ $n := partial "entry-number.html" . }}
+    <a class="pager-next" href="{{ .RelPermalink }}"><span class="pager-label">Next · No. {{ $n }}</span><span class="pager-title">{{ .Title }}</span></a>
+    {{- end }}
+  </nav>
+  {{- end }}
+</main>
+{{ end }}
