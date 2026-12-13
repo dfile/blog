@@ -16,7 +16,7 @@ Front matter:
 ```yaml
 title: "Which primes are sums of two squares?"
 date: 2026-12-08
-subjects: ["Number theory"]        # one or more; each gets its own page under /subjects/
+subjects: ["Math"]                  # one or more; each gets its own page under /subjects/
 revisions:                         # optional, shown in the margin
   - date: 2026-12-10
     note: Fixed a sign in the second equation.

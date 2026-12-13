@@ -1,7 +1,7 @@
 ---
 title: "Predicting a half marathon from a 10K"
 date: 2026-09-20
-subjects: ["Running"]
+subjects: ["Data science"]
 sample: true
 ---
 

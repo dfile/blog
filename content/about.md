@@ -6,7 +6,7 @@ title: "About"
 
 This is a notebook kept in public. Entries are numbered in the order they were written. Some are finished and some are still being worked out. When an entry changes after it's published, the change is noted in its margin with a date.
 
-Subjects so far: data science, number theory, software engineering, site reliability engineering, and now and then running and music.
+Subjects: math and data science.
 
 ## Elsewhere
 

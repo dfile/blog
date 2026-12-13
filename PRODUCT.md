@@ -12,7 +12,7 @@ Hugo (already installed via Homebrew; single binary, no Node dependencies) with 
 
 ## Users
 
-Primarily the author: the blog is a place to think in public, working through ideas in data science, math (especially number theory), software engineering and site reliability engineering, with occasional posts on running and music. Secondary readers are curious technical people who arrive from a link or search and read one post closely; they are a bonus, not the target.
+Primarily the author: the blog is a place to think in public, working through ideas in math and data science. Secondary readers are curious technical people who arrive from a link or search and read one post closely; they are a bonus, not the target.
 
 ## Product Purpose
 
@@ -20,7 +20,7 @@ A personal blog that makes it easy to write and publish technical reasoning (pro
 
 ## Positioning
 
-One person's working notebook across mathematics, data and production engineering, plus running and music. The mix of topics and the unfinished, exploratory voice are the point; it is not a polished tutorial site or a résumé.
+One person's working notebook in mathematics and data science. The unfinished, exploratory voice is the point; it is not a polished tutorial site or a résumé.
 
 ## Operating Context
 
@@ -30,7 +30,7 @@ Posts are written as Markdown files in a git repo and published by pushing to Gi
 
 - Must render inline and display LaTeX math and syntax-highlighted code blocks well.
 - Figures are static images (plots exported from Python); no notebooks or interactive demos for now.
-- Topics: data science, math/number theory, software engineering, SRE, running, music. Readers need to be able to browse by topic.
+- Topics: math and data science (narrowed by the user on 2026-12-13 from a wider list that included software, SRE, running and music). Readers need to be able to browse by topic.
 - Static hosting only (GitHub Pages): no server, no database.
 - Open: custom domain (the user has one, not yet given). Site title defaults to "Dan File" until the user names the blog.
 

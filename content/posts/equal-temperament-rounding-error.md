@@ -1,7 +1,7 @@
 ---
 title: "Equal temperament is a rounding error"
 date: 2026-10-12
-subjects: ["Music"]
+subjects: ["Math"]
 sample: true
 ---
 

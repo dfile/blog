@@ -1,7 +1,7 @@
 ---
 title: "Your p99 is lying: don't average percentiles"
 date: 2026-11-21
-subjects: ["SRE"]
+subjects: ["Data science"]
 sample: true
 revisions:
   - date: 2026-11-29

@@ -1,6 +1,6 @@
 ---
 name: Dan File
-description: One person's quad-ruled working notebook in mathematics, data, production engineering, running and music.
+description: One person's quad-ruled working notebook in mathematics and data science.
 colors:
   paper: "#fbfcfe"
   grid-blue: "#d6e2f3"

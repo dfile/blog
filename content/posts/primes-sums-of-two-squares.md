@@ -1,7 +1,7 @@
 ---
 title: "Which primes are sums of two squares?"
 date: 2026-12-08
-subjects: ["Number theory"]
+subjects: ["Math"]
 sample: true
 ---
 

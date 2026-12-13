@@ -4,7 +4,7 @@ title = "Dan File"
 enableRobotsTXT = true
 
 [params]
-  description = "Data science, number theory, software and reliability engineering, worked out in public. Sometimes running and music."
+  description = "Math and data science, worked out in public."
   author = "Dan File"
   notebook = 1
 
