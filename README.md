@@ -39,7 +39,6 @@ Entry numbers (No. 1, 2, 3…) come from the date order and are assigned automat
 
 For a custom domain, add it under Settings → Pages and add a `static/CNAME` file containing the domain.
 
-## Placeholders to replace
+## License
 
-- `content/about.md` and `content/now.md` are placeholders.
-- `title` in `hugo.toml` if the blog gets a name other than "Dan File".
+Code is licensed MIT (see `LICENSE`). Content in `content/` is licensed CC BY 4.0.
