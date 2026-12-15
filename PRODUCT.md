@@ -42,6 +42,8 @@ None yet beyond the author's name.
 
 No existing posts, logo or assets. Do not fabricate posts, bios, credentials or reader quotes; placeholder content must be clearly marked as a sample.
 
+Confirmed author facts (from the user, 2026-12-13; used on the About page): data scientist in financial services; background in number theory, specifically automorphic representation theory, with five years of research after the Ph.D. before a career change to data science for financial services; inventor on several patents for machine-learning-assisted systems for cloud computing; recent breakthroughs in number theory have revived their interest, and they are reading about the Riemann Hypothesis and elliptic curve cryptography. Do not add specifics beyond these (institutions, patent counts, dates). The user asked (2026-12-13) that the site not name their employer: keep the employer's name off public pages and out of this repo.
+
 ## Product Principles
 
 1. Writing comes first: publishing a post is just adding a Markdown file.

@@ -179,7 +179,6 @@ img{max-width:100%;height:auto}
   font:800 clamp(36px,4.4vw,56px)/1.07 var(--display);letter-spacing:-.03em;text-wrap:balance;
   padding-top:calc(var(--u) / 2);
 }
-.sample-note{grid-column:3;grid-row:2;margin:var(--u) 0 0;font:500 14px/var(--u) var(--display);color:var(--blue);border:1px solid var(--rule);background:var(--paper);padding:calc(var(--u) / 2 - 1px) var(--u);justify-self:start}
 
 .revisions{grid-column:1;text-align:right;padding-right:var(--u);font:500 13px/18px var(--display);color:var(--ink-soft);align-self:start}
 .revisions h2{margin:0 0 6px;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
@@ -311,7 +310,6 @@ img{max-width:100%;height:auto}
   .post-meta{display:flex;flex-wrap:wrap;gap:0 var(--u);margin:0}
   .post-meta dd{margin:0}
   .post-meta dt{display:none}
-  .sample-note{grid-row:3}
   .revisions{grid-column:3;text-align:left;padding:0;margin-bottom:var(--u)}
   .revisions+.prose,.post article>.revisions{grid-row:auto}
   .prose{box-shadow:0 0 0 12px var(--paper)}

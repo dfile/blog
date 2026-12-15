@@ -24,7 +24,7 @@ revisions:                         # optional, shown in the margin
 
 Entry numbers (No. 1, 2, 3…) come from the date order and are assigned automatically.
 
-**Math:** `$inline$` or `\(inline\)`, `$$display$$` or `\[display\]`. It's rendered to HTML at build time (KaTeX), so pages ship no math JavaScript.
+**Math:** `$inline$` or `\(inline\)`, `$$display$$` or `\[display\]`. It's rendered to HTML at build time (KaTeX), so pages ship no math JavaScript. The KaTeX stylesheet and fonts are hosted in `static/katex/` (v0.19.1). If equations ever look misaligned after a Hugo upgrade, the stylesheet probably needs updating to the KaTeX version that Hugo's release notes ask for.
 
 **Code:** fenced blocks with a language, e.g. ```` ```python ````.
 
@@ -42,5 +42,4 @@ For a custom domain, add it under Settings → Pages and add a `static/CNAME` fi
 ## Placeholders to replace
 
 - `content/about.md` and `content/now.md` are placeholders.
-- The five posts marked `sample: true` exist to show formatting; delete them or replace them.
 - `title` in `hugo.toml` if the blog gets a name other than "Dan File".
